@@ -1,3 +1,6 @@
+#@##social_links
+###social_links:not(:has(a[href*="/rss"]))
+###social_links a:not([href*="/rss"])
 ##.elementor-social-icon:not([href*="/feed"])
 ##.elementor-social-icons-wrapper:not(:has([href*="/feed"]))
 ##.elementor-widget-social-icons:not(:has([href*="/feed"]))
