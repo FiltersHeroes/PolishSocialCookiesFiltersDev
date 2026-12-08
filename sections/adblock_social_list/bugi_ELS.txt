@@ -1,6 +1,5 @@
-#@##social_links
-###social_links:not(:has(a[href*="/rss"]))
 ###social_links a:not([href*="/rss"])
+###social_links:not(:has(a[href*="/rss"]))
 ##.elementor-social-icon:not([href*="/feed"])
 ##.elementor-social-icons-wrapper:not(:has([href*="/feed"]))
 ##.elementor-widget-social-icons:not(:has([href*="/feed"]))
@@ -12,6 +11,7 @@
 ##[class] .button-twitter:not([id*="tab-panel"])
 ##[class] .button-twitter:not([id*="tab-panel"]) .dashicons-twitter
 ##a.footer-social-el:not([href^="mailto:"])
+#@##social_links
 #@#.button-facebook
 #@#.button-twitter
 #@#.cookie-bottom-layer
