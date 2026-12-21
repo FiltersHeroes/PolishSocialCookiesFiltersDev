@@ -6,8 +6,8 @@
 ! Required: Do poprawnego działania wymagana jest lista EasyList Social List (EasyList – Social Widgets) wraz z EasyList (Ads) lub AdGuard Base (w produktach AdGuard)!
 ! Collaborators: MajkiIT, blocker999, hawkeye116477, xxcriticxx, KonoromiHimaries, RikoDEV, krystian3w
 ! Homepage: https://www.certyficate.it/
-! Version: 2026.12.20.0
-! Last modified: Sun, 20 Dec 2026, 11:56 UTC+00:00
+! Version: 2026.12.21.0
+! Last modified: Mon, 21 Dec 2026, 20:37 UTC+00:00
 ! Expires: 2 days
 ! Support:
 !   Email => errorsfilters@certyficate.it
@@ -18,7 +18,7 @@
 ! Copyright © 2026 Certyficate IT
 ! Copyright © 2026 Filters Heroes
 ! Najnowsza wersja zawsze na: https://www.certyficate.it/adblock/
-! v.2026.12.20.0 aktualizacja: nie, 20 gru 2026, 11:56 UTC+00:00
+! v.2026.12.21.0 aktualizacja: pon, 21 gru 2026, 20:37 UTC+00:00
 !
 !
 !#safari_cb_affinity(social)
@@ -2069,6 +2069,8 @@ blog.eduweb.pl##footer .foo > aside:first-of-type > a:not([href*="/feed/"])
 blog.eduweb.pl##footer .mobile > ul ~ div > a:not([href*="/feed/"])
 blog.eobuwie.com.pl##.instagram-size-small.instagram-pics
 blog.gdaq.pl##.soc_squared
+blog.github.com##footer ul[class*="social"] li a:not([href*="github.com"])
+blog.github.com##header ul:has(li a[href*="share"])
 blog.goeste.pl#?#.elementor-location-footer .elementor-widget-heading:has-text(Obserwuj nas)
 blog.goeste.pl#?#.elementor-widget-wrap > .elementor-widget-heading:has-text(/^(Facebook|YouTube|Dołącz do nas)$/)
 blog.goeste.pl#?#.elementor-widget-wrap > .elementor-widget-heading:has-text(/^(Facebook|YouTube|Dołącz do nas)$/) + div
