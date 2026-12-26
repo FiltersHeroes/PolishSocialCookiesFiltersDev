@@ -1,24 +1,26 @@
+hurch.pl##.footer_socials_wrapper
+wkato.app##.offcanvas__social > ul > li:has(a[href*=".com/"])
+wkato.app##.offcanvas__social > ul > li:has(a[href*=".com/"]) { remove: true }
+tylkotostore.pl##.bhfb-component-social
+pkobp.pl##ul[class*="SocialIcons-root"]
+przelewy24.pl##.social-icons
+eservice.pl##.social-links
+pysznekarmy.pl###box-bottom-social li:not(:has(a[href*="goo.gl/maps/"]))
+rezydencjanova.pl##.footer__col--socials
+vovarax.com##.footer__block-social
+mizumisushi.pl##.header-social-wrap
+perla.pl##.widget_social_links_widget
+leclerc.warszawa.pl##.socialsLinksList
+westfield.com##ul[class*="socialLinks"]
+restauracjewiking.pl##.jmm-social
+mpcforum.pl##.mpc2025-social__item--facebook
+babaco.store##.t4s-socials-block
+tcz.pl##.social-icons li:has(a[href*=".com/"]:not([href*="play.google"]))
+ziololek.pl##.social
+obserwatorlogistyczny.pl##li.social-icons-item:not(:has(.rss-social-icon))
 0db.pl##.header-social-icon:not([data-tooltip*="RSS"])
 0db.pl##footer .ttip:not([data-tooltip*="RSS"])
 ~azure.microsoft.com,microsoft.com##div[id^="socialfollow-"]
-1login.wp.pl,poaczta.o2.pl,poczta.wp.pl,www.wp.pl#@#a[class][href*="instagram.com"][title^="Instagram"][target="_blank"]
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#a[href*=","][title*=" "] ~ div button:has(svg)
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article ~ div span > a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="tiktok.com"])
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article ~ div span:has-text(Dołącz do nas)
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article#main-content > div:first-child + div:last-child > div:first-child > div:only-child > button[aria-label="Zapisz na później"] ~ div
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article#main-content > div:first-child + div:last-child > div:first-child > div:only-child > button[title="Zapisz na później"] ~ div
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article#main-content > div[class]:nth-child(2) > div[class]:first-child > div[class*=" "]:first-child > div[class*=" "][role="button"]:nth-child(-n+2):has(> div[class] > svg)
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article#main-content > div[class]:nth-child(n+2):nth-child(-n+3) > div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) > :not(:last-child)
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) > div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) + div > div
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) > div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) > :not(:last-child)
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) ~ div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) + div > div
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#div[aria-label="Menu"] + div[class*=" "] > aside > div:has(> p + div > a[href*=".com/"]:is([href*="facebookc.com"], [href*="twitter.com"]))
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#header[data-st-area="header"] ~ div > div[class*=" "] > aside > div:has(> p + div > a[href*=".com/"]:is([href*="facebookc.com"], [href*="twitter.com"]))
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@?#article ~ div span:has-text(Dołącz do nas)
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@?#article#main-content > div[class]:nth-child(n+2):nth-child(-n+3) > div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) > :not(:last-child)
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@?#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) > div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) + div > div
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@?#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) > div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) > :not(:last-child)
-1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@?#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) ~ div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) + div > div
 2fas.com##footer div[class*="footer-group"]:has(h3[class*="footer_connect" i])
 2kc.pl##.container.userfooter > .row > div > a[href*=".com/"]
 2lhome.pl##footer h3:has(+ .widget-social)
