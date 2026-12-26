@@ -1,3 +1,6 @@
+@@/images/ico_gallery.png$image,domain=moja-ostroleka.pl
+@@/inst.$image,domain=pfron.org.pl
+@@/instagram_logo$domain=downdetector.pl
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#a[class][href*="instagram.com"][title^="Instagram"][target="_blank"]
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#a[href*=","][title*=" "] ~ div button:has(svg)
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@#article ~ div span > a[href*=".com/"]:is([href*="facebook.com"], [href*="instagram.com"], [href*="tiktok.com"])
@@ -16,9 +19,6 @@
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@?#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) > div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) + div > div
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@?#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) > div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) > :not(:last-child)
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@?#article#main-content ~ div[class]:nth-child(n+2):nth-child(-n+3) ~ div[class]:nth-child(-n+2) > div[class]:has(> span:has-text(/^Udostępnij:?$/)) + div > div
-@@/images/ico_gallery.png$image,domain=moja-ostroleka.pl
-@@/inst.$image,domain=pfron.org.pl
-@@/instagram_logo$domain=downdetector.pl
 aldi.pl#@##share
 appleworld.pl,esklep-porta.pl,lzx.pl,zwierzecisie.pl#@#.fa-facebook
 avast.com,invado.pl,karointhekitchen.com,szkolymedyczne.eu,tenit.com.pl,upflix.pl#@#.social-icons
