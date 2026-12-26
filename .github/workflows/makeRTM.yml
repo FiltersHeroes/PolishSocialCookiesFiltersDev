@@ -9,7 +9,7 @@ on:
 jobs:
   RTM:
     runs-on: ubuntu-latest
-    container: ghcr.io/filtersheroes/rtm_image:3.0.17
+    container: ghcr.io/filtersheroes/rtm_image:3.0.18
     permissions:
       contents: write
     steps:
