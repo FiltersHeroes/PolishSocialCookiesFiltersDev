@@ -6,8 +6,8 @@
 ! Required: Do poprawnego działania wymagana jest lista EasyList Cookie List (EasyList - Cookie Notices) wraz z EasyList (Ads) lub AdGuard Base (w produktach AdGuard)!
 ! Collaborators: MajkiIT, F4z, xxcriticxx, blocker999, hawkeye116477, krystian3w
 ! Homepage: https://www.certyficate.it/
-! Version: 2026.12.27.0
-! Last modified: Sun, 27 Dec 2026, 23:06 UTC+00:00
+! Version: 2027.1.2.0
+! Last modified: Sat, 02 Jan 2027, 00:52 UTC+00:00
 ! Expires: 2 days
 ! Support:
 !   Email => errorsfilters@certyficate.it
@@ -16,10 +16,10 @@
 ! Redundant Checker => https://www.certyficate.it/redundant_checker/redundantRuleChecker.html
 ! Opcjonalne rozszerzenie uzupełniające „Polska Ciasteczkowa Zgoda" => https://github.com/FiltersHeroes/PolishCookieConsent#jak-zainstalowa%C4%87
 ! License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0)
-! Copyright © 2026 Certyficate IT
-! Copyright © 2026 Filters Heroes
+! Copyright © 2027 Certyficate IT
+! Copyright © 2027 Filters Heroes
 ! Najnowsza wersja zawsze na: https://www.certyficate.it/adblock/
-! v.2026.12.27.0 aktualizacja: nie, 27 gru 2026, 23:06 UTC+00:00
+! v.2027.1.2.0 aktualizacja: sob, 02 sty 2027, 00:52 UTC+00:00
 !
 !
 ! Specyficzne filtry ukrywające
@@ -1145,6 +1145,7 @@ express.pl##.notifications__wrapper
 expressochaczewski.pl###wpfront-notification-bar-spacer
 extension.admitad.com##.privacybar
 extradom.pl##.ed-cookies-message
+extranet.porta.com.pl,info.porta.com.pl##.alert-warning.alert:has([href*="/cookiePolicy.html"])
 extraserv.pl##div#uwaga
 extraswiecie.pl,modr.pl,swiecie.eu##.region-gdpr
 ey.com##.cookienotification
@@ -1184,6 +1185,7 @@ fiatklubpolska.pl#?##navbar_notice_1.restore > center:first-of-type:has-text(coo
 fightershop.com.pl,swiatchoinek.com##.cMonster
 figowesmaki.pl###cpBox
 fikiri.net###gdpr-cookie-consent-show-again, #gdpr-ccpa-gdprmodal, #gdpr-gdprmodal
+filehippo.pl,softonic.pl##.consents-open-preferences
 filoma.org###app-confirm-dialog
 filoma.org,hotelbb.pl,interprojekt.pl,mck.krakow.pl,polskiprawnik.pl,yes.pl##.reveal-modal-bg
 finishparkiet.com.pl,jogapiekna.com###cs_preview_popup
@@ -1523,7 +1525,6 @@ info24.rzeszow.pl##.ja-box-right.column.ja-box-wrap
 info-car.pl##app-accept-cookies
 info-instal.com,kokardka.eu,pbspolska.eu##.wpgdprc-consent-bar.wpgdprc
 info-kujawy.pl#?#div[class*="sidebar"] > div.art-block:has(h6:has-text(plików cookie))
-info.porta.com.pl##.alert-warning.alert:has([href*="/cookiePolicy.html"])
 infoaudio.pl,infomusic.pl,obiektyspa.com###privacy-alert, #privacy-alert-blur
 infobus.eu,notowania.kpodr.pl##div[id^="layer"][style]
 infocredit-online.pl###modal-warper
@@ -2532,6 +2533,9 @@ prgok.pl###top_i
 prideshop.pl,queer.pl##.box-rodo
 primulator.pl###CookieInfoFooter.cookieInfoFooter
 prk24.pl##.rk-cookie-overlay
+pro-link.pl###plcc-open-btn.plcc-open-btn
+pro-link.pl###plcc-overlay.plcc-overlay
+pro-link.pl###plcc-popup.plcc-popup
 profilki.pl##div.centering.tile:has(img[src="/img/lay/maskotka_ciastko.png"])
 profkos.pl##.module-header_notice
 progrupa.com###progrupa_cookie_policy
@@ -2996,6 +3000,7 @@ ticketos.pl###prywatnosc
 tickets.pl##.app-cookies
 tiendeo.pl###cookiesModal_bottom
 tiktok.com##div[role*="alert"][class*="BannerContainer"]:has(a[href*="/privacy-policy"])
+time4china.com##.cc-bar
 tipo.live##.tipo__home--cookie-consent
 tkchopin.pl##.ui-notificationbar
 tlcpolska.pl###dni-notifications
@@ -3174,6 +3179,7 @@ witan-posadzki.pl##.cc-link
 witryna.pl##div[class][style][data-cookie-path]
 wittchen.com##.footer__cookie-alert--wrapper
 wix.com###cookieNotificationBannerWrapper
+wizytowka-google.pl##.fixed[aria-label="Zgoda na statystyki"]
 wizytowki4you.pl##smq-popup
 wkato.app###cookieConsentButton
 wlc.pl###sgpb-popup-dialog-main-div-wrapper
