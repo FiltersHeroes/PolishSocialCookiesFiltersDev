@@ -6,8 +6,8 @@
 ! Required: Do poprawnego działania wymagana jest lista EasyList Social List (EasyList – Social Widgets) wraz z EasyList (Ads) lub AdGuard Base (w produktach AdGuard)!
 ! Collaborators: MajkiIT, blocker999, hawkeye116477, xxcriticxx, KonoromiHimaries, RikoDEV, krystian3w
 ! Homepage: https://www.certyficate.it/
-! Version: 2026.12.27.1
-! Last modified: Sun, 27 Dec 2026, 23:33 UTC+00:00
+! Version: 2027.1.2.0
+! Last modified: Sat, 02 Jan 2027, 00:52 UTC+00:00
 ! Expires: 2 days
 ! Support:
 !   Email => errorsfilters@certyficate.it
@@ -15,10 +15,10 @@
 !   Development => https://github.com/FiltersHeroes/PolishSocialCookiesFiltersDev
 ! Redundant Checker => https://www.certyficate.it/redundant_checker/redundantRuleChecker.html
 ! License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0)
-! Copyright © 2026 Certyficate IT
-! Copyright © 2026 Filters Heroes
+! Copyright © 2027 Certyficate IT
+! Copyright © 2027 Filters Heroes
 ! Najnowsza wersja zawsze na: https://www.certyficate.it/adblock/
-! v.2026.12.27.1 aktualizacja: nie, 27 gru 2026, 23:33 UTC+00:00
+! v.2027.1.2.0 aktualizacja: sob, 02 sty 2027, 00:52 UTC+00:00
 !
 !
 !#safari_cb_affinity(social)
@@ -1520,6 +1520,9 @@ artkomiks.pl,tajfuny.pl##.nm-top-bar-social
 artlazienkowe.pl,mediapart.pl,veoveo.pl###widget_shop2
 artmuseum.pl##.fbk, .twt
 artsandculture.google.*##a[aria-label^="Udostępnij"]:not([aria-label*="e-mail"], [aria-label*="Classroom"])
+artsento.pl##.block-instagram__title
+artsento.pl##.site-footer__heading:has(+ .site-footer__social)
+artsento.pl##.site-header__social a
 arturjablonski.com##.social-media-fluid, .like-container
 artyferia.pl##.footer div.col:nth-of-type(4) > .title
 artykuly-tapicerskie.pl###Spolecznosci
@@ -8793,6 +8796,7 @@ softmm.com.pl##.row.footer > .container.userfooter > .row > p
 softnet.pl##.tsSocial
 softonic.pl##.page-footer__list--social
 softonic.pl##.page-footer__title:has(~ .page-footer__list--social)
+softonic.pl##footer > div > div:first-child > div:nth-child(4):has(> ul:nth-child(2):last-child a[href*="facebook.com/"])
 sohosoft.pl##div[class^="socialInfo_iconsContainer_"]
 sohost.com#?#div.section:nth-of-type(2):has-text(Ostatnie Tweety)
 sohost.pl##.naglowek-dol-menu-facebook
